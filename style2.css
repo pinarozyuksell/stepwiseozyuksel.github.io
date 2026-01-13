@@ -1,0 +1,70 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Uzun metinler için yukarıdan başla */
+    min-height: 100vh;      /* Sayfa uzayabilsin */
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    max-width: 800px;
+    width: 100%;
+    text-align: left;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#text-to-read {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+#text-to-read span {
+    padding: 2px 4px;
+    border-radius: 3px;
+    transition: background 0.2s; /* Renk geçişi yumuşak olsun */
+}
+
+/* ----- İŞTE İSTEDİĞİN RENKLENME BURADA ----- */
+.highlight {
+    background-color: #f1c40f; /* Sarı arka plan */
+    color: #000; /* Siyah yazı */
+    font-weight: bold;
+}
+/* ------------------------------------------- */
+
+.controls {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+#play-btn { background-color: #2c3e50; color: white; }
+#stop-btn { background-color: #e74c3c; color: white; }
+button:hover { opacity: 0.9; }
